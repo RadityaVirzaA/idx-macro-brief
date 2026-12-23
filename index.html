@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IDX Macro &amp; Commodity Brief — Indonesia Market Intelligence</title>
+  <meta name="description" content="Automated Indonesia Macro, Global Commodities & Multi-Sector IDX Intelligence Dashboard powered by Python, Gemini 2.5 Flash & GitHub Actions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="logo-mark">IDX</div>
+        <div>
+          <div class="brand-title">IDX Macro &amp; Commodity Brief</div>
+          <div class="brand-sub">Indonesia Multi-Sector Equities, Global Commodities, FX &amp; AI Daily Synthesis</div>
+        </div>
+      </div>
+      <div class="top-links">
+        <a class="pill-link" href="https://radityavirzaa.github.io" target="_blank" rel="noopener">Portfolio</a>
+        <a class="pill-link" href="https://github.com/RadityaVirzaA/idx-macro-brief" target="_blank" rel="noopener">GitHub Repo →</a>
+      </div>
+    </header>
+
+    <div class="meta-bar">
+      <div><span class="live-dot"></span>Last synced: <strong id="updatedAt">Loading...</strong></div>
+      <div>Auto-refreshed weekdays via GitHub Actions (Python + Yahoo Finance + Gemini 2.5 Flash)</div>
+    </div>
+
+    <!-- Macro & Commodities Strip -->
+    <div class="macro-grid" id="macroGrid"></div>
+
+    <!-- AI Macro Brief -->
+    <section class="brief-card">
+      <div class="brief-head">
+        <div>
+          <div style="font-size:0.74rem;font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:0.08em;color:#38bdf8;">
+            // AI Daily Macro &amp; Commodity Synthesis
+          </div>
+        </div>
+        <span class="regime-badge" id="regimeBadge">Loading...</span>
+      </div>
+      <div class="brief-summary" id="briefSummary">Loading market synthesis...</div>
+      <ul class="brief-list" id="briefBullets"></ul>
+    </section>
+
+    <!-- Multi-Sector IDX Watchlist + Live News -->
+    <div class="main-grid">
+      <section class="panel">
+        <div class="panel-head">
+          <div class="panel-title">Multi-Sector IDX Watchlist (30D Sparklines)</div>
+          <span style="font-size:0.76rem;color:#94a3b8;">Click headers to sort</span>
+        </div>
+        <div class="controls">
+          <div id="sectorChips" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+          <input class="search-input" id="stockSearch" type="text" placeholder="Filter ticker or name..." />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-sort="symbol">Ticker</th>
+                <th>Sector</th>
+                <th data-sort="price">Price (IDR)</th>
+                <th data-sort="change_1d_pct">1D %</th>
+                <th data-sort="change_1m_pct">1M %</th>
+                <th>30D Trend</th>
+              </tr>
+            </thead>
+            <tbody id="stockBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside class="panel">
+        <div class="panel-head">
+          <div class="panel-title">Live Indonesia Market &amp; FX Headlines</div>
+        </div>
+        <div class="news-list" id="newsList"></div>
+      </aside>
+    </div>
+
+    <footer>
+      <span>IDX Macro &amp; Commodity Brief • Built by <a href="https://radityavirzaa.github.io" target="_blank" rel="noopener">Raditya Virza</a></span>
+      <span>For educational &amp; market intelligence purposes only — not financial advice.</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
