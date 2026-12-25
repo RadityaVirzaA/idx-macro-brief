@@ -1,5 +1,5 @@
 {
-  "updated_at_wib": "25 Dec 2026 • 00:24 WIB",
+  "updated_at_wib": "26 Dec 2026 • 00:19 WIB",
   "macro": [
     {
       "symbol": "^JKSE",
@@ -40,13 +40,12 @@
       "label": "USD / IDR",
       "group": "FX",
       "unit": "IDR",
-      "price": 18347.0,
-      "change_1d_pct": -0.29,
-      "change_1m_pct": 0.91,
-      "high_1m": 18427.9,
+      "price": 18425.0,
+      "change_1d_pct": -0.13,
+      "change_1m_pct": 1.16,
+      "high_1m": 18449.0,
       "low_1m": 17708.0,
       "sparkline": [
-        17708.0,
         18349.9,
         18249.0,
         17852.4,
@@ -65,7 +64,8 @@
         18418.9,
         18379.0,
         18401.0,
-        18347.0
+        18449.0,
+        18425.0
       ],
       "currency": "IDR"
     },
@@ -74,9 +74,9 @@
       "label": "Gold (COMEX)",
       "group": "Commodity",
       "unit": "USD/oz",
-      "price": 3647.4,
-      "change_1d_pct": 0.8,
-      "change_1m_pct": 2.4,
+      "price": 3646.7,
+      "change_1d_pct": 0.78,
+      "change_1m_pct": 3.14,
       "high_1m": 3801.8,
       "low_1m": 3535.8,
       "sparkline": [
@@ -99,7 +99,7 @@
         3635.9,
         3607.3,
         3618.6,
-        3647.4
+        3646.7
       ],
       "currency": "USD"
     },
@@ -108,9 +108,9 @@
       "label": "WTI Crude Oil",
       "group": "Commodity",
       "unit": "USD/bbl",
-      "price": 81.03,
-      "change_1d_pct": -0.32,
-      "change_1m_pct": -1.24,
+      "price": 80.93,
+      "change_1d_pct": -0.44,
+      "change_1m_pct": -3.29,
       "high_1m": 86.99,
       "low_1m": 76.08,
       "sparkline": [
@@ -133,7 +133,7 @@
         81.94,
         84.34,
         81.29,
-        81.03
+        80.93
       ],
       "currency": "USD"
     },
@@ -142,9 +142,9 @@
       "label": "Copper",
       "group": "Commodity",
       "unit": "USD/lb",
-      "price": 5.52,
-      "change_1d_pct": 2.0,
-      "change_1m_pct": 2.95,
+      "price": 5.51,
+      "change_1d_pct": 1.91,
+      "change_1m_pct": 3.44,
       "high_1m": 5.62,
       "low_1m": 5.22,
       "sparkline": [
@@ -167,7 +167,7 @@
         5.42,
         5.39,
         5.41,
-        5.52
+        5.45
       ],
       "currency": "USD"
     },
@@ -176,9 +176,9 @@
       "label": "Arabica Coffee",
       "group": "Commodity",
       "unit": "USc/lb",
-      "price": 293.4,
-      "change_1d_pct": -0.69,
-      "change_1m_pct": 9.25,
+      "price": 293.15,
+      "change_1d_pct": -0.78,
+      "change_1m_pct": 6.35,
       "high_1m": 295.45,
       "low_1m": 267.25,
       "sparkline": [
@@ -201,7 +201,7 @@
         286.35,
         280.4,
         295.45,
-        293.4
+        293.15
       ],
       "currency": "USX"
     },
@@ -210,10 +210,10 @@
       "label": "S&P 500",
       "group": "Global",
       "unit": "pts",
-      "price": 7432.1,
-      "change_1d_pct": 0.73,
-      "change_1m_pct": 3.21,
-      "high_1m": 7432.1,
+      "price": 7430.93,
+      "change_1d_pct": 0.71,
+      "change_1m_pct": 3.45,
+      "high_1m": 7430.93,
       "low_1m": 6893.46,
       "sparkline": [
         7297.49,
@@ -235,7 +235,7 @@
         7349.16,
         7318.07,
         7378.44,
-        7432.1
+        7430.93
       ],
       "currency": "USD"
     }
@@ -607,28 +607,16 @@
   ],
   "headlines": [
     {
-      "title": "Cetak Rekor Terbanyak, Ini Daftar Saham Delisting dari BEI Tahun 2026! - CNBC Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUkhfTDhIclhWWFo2ZVl4aXpyX1dKbGtkNUk4dzJEVXNsWlQ3NTZ1UXN2UDFndlBfeFpPclk5U3QzSXRlRTFLSEtzU0tkRWdQNFpWdWMzendvNWJRcnZTU2Vac3k1QXh4NG1nM0s5UXpWWkd2RDV0Uk9YM19FZU1iUmRWYlg0Wjc2dDI1ZF9qVlFYZk9ZbW14aVEyS0JaNkdiRVlreWN3WG9DZncwdWxiNUR2LW51enA5OHVENEJHRmJnelVLaVFSQ1hB0gHPAUFVX3lxTE44eDBwMkt3UVltNm5jc1FteS15Rl9WUmZlamNlU3laU3hfZGJQN1VMVnVNWWRtaVhHZ2tLb2JKOEhyV0VEY051S0xIc201RVVTa1lhaHFPVGdUb3VHZzdCWTdBWGtnOTJhaTRyVGpBSGJjb0x2MTlhV0VvRGRoVGNWaUQxVlI5aUpCNUQxVjhTSFk1d2l1TkRhMC1fOGRvRXBlczFHX3Z0dTUzMEdqYkZEandHNE1yM3BwUmhia0xFNHFXc05yR2F4UnZWUFRNdw?oc=5",
+      "title": "DJP Kantongi Data Investor Saham Penunggak Pajak dari KSEI - Ortax",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONUpOYUZGVFN1Rkhfamt4OTJwVzlRTTc5ZXZoM2d2Y2xTVktwSmUyZkFJX3dTdkdvUWtfTzhQQU5fWk1rVFAyQm9ueTVqc3JBZFpxRDBnZXpDQmo4RkZBZ3FZRl9SdFB0dGdiMm9fTm5Oa0dBLWk4OU1DV2xQc2NxRzFR?oc=5",
+      "source": "Ortax",
+      "pub_date": "Fri, 25 Dec 2026 14:20:05 GMT"
+    },
+    {
+      "title": "IHSG Sempat Terbang Diatas 9.000 Lalu Terhempas ke 5.000, Ini Kisahnya - CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUhnS05fSk56bjN1LWh1NUNWeHNlTDhsRzJoMWhEUG5ERmdVdVNXOGNoX2FzcXFrX1Rhc2tHRG1yMzB6a1lFQ050aW02SUcwRFVTQ1UydlU4Y29tRVN0bkFfTHB1QzdXM3p2QzNCalZuWFR6M0l2OFMtLVMyWmxaeGs4MUxhRzF3b2VJdEFrRnVhUk5yNjZZUzhmR05yajFZM0hfTW1TbUQ0UldpcWh1b25TRzZmdnpTSWV5Qm5lYktydFVTZVBNZ9IBzgFBVV95cUxOb28tMW0xZ1VmLWx3aFpXeDZlMjBpaklMRUdsQXRyenBUSkZINklnQm9EalE0U1lGS0F5c25IZmM0ZHRCLXpjN0RxWkRvcDRnZk1MWXJobVNnWEp2cVBUNEdfcER2cktpUmRSdHVYdGV6RmtfR04xbnNnSWdyLXhTZnR6NUlkVHYyMmFEM1V4TzFoTUo4LVBZYzg4MFdPb2IwTVpIdnNlWnNyZ3Joa1F2c1ZieXViUzR3TTJKLTRSVlJlbHBpNUdOWk1ZckFXdw?oc=5",
       "source": "CNBC Indonesia",
-      "pub_date": "Thu, 24 Dec 2026 09:00:33 GMT"
-    },
-    {
-      "title": "Rupiah Indonesia Bertahan di Tengah Perdagangan yang Tipis di Balik Liburan, Dukungan Kebijakan - www.fxstreet-id.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLUJGWXktU1BEQTI1T3pTMnJFdUtfZGdEM1ZLQnkyOXJOSDVWVHREejFvSjZmSVVfd2JGSHNTS2poQ01xN1QtclNPbi1hbktTbElGSEE1OG5YNWZ0RUpFMHhVNGlHR0VpVVNvMHRhOC1uZlA2VmY1NlA3T2RUY0pXa3VnY2tralVQNm5uc2oyYzdFcUNLRzJHbElNNDhIZ3oyVjl6N3lNZnF1LUVFU04yQnl1LXlndDJnbmc?oc=5",
-      "source": "www.fxstreet-id.com",
-      "pub_date": "Thu, 24 Dec 2026 06:20:01 GMT"
-    },
-    {
-      "title": "Kenali Faktor-Faktor yang Memengaruhi IHSG – Berita dan Informasi - Universitas Muhammadiyah Sumatera Utara",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9saXdPUFJTMGJwekcyT0ZKSDJmV3lJVHFNU2JpcmVKSmtwWHR2ampmbm92YlA0ZjBZTVB2b25SMHd2ZWM2aEd5VTlhRGprdVhzVU8xTkNia2EyM1NmTU5hZUtfZU0xek5FdUZtZVIwcFE5ZTFueDRpUg?oc=5",
-      "source": "Universitas Muhammadiyah Sumatera Utara",
-      "pub_date": "Thu, 24 Dec 2026 11:35:47 GMT"
-    },
-    {
-      "title": "Rupiah Indonesia Bertahan di Tengah Perdagangan Libur, Dukungan Kebijakan - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91VGlTX1VvSFplOG9EM2lzMkFoOUpCTGtYUmtzNjJnWUpTOUF1cDFPQ1VhclBPMWJwa0JseXBzNkNXc1NrcmRSbC0tZTUyYXN4WkcxNzlldV8xNTZudDBmNlBnZGFTck1T?oc=5",
-      "source": "TradingView",
-      "pub_date": "Thu, 24 Dec 2026 06:20:00 GMT"
+      "pub_date": "Fri, 25 Dec 2026 09:00:21 GMT"
     },
     {
       "title": "Cara Beli Saham ACES (Aspirasi Hidup Indonesia) di Ajaib - Ajaib",
@@ -637,22 +625,34 @@
       "pub_date": "Wed, 23 Dec 2026 10:43:05 GMT"
     },
     {
-      "title": "Hilirisasi Presiden Prabowo Diproyeksikan Perkuat Rupiah Tahun 2027 - TVRI News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUWpoSTc5bl8zdlo4NlVrWG9ZQWMtM3ZUTWdNM1BDSVlicmJVV2pDZGNhVzBHQ25DRzc2dWR5TWw4WGdBa05BeGhxY2doay01bkp4cnFZWWM5S3FDSEtPTUpjUHVpZHJaaEtZM1hEWkJpWDhTNXdxbV82Q1UxWk84ajNKeUlneHpqc19uM3pEZnRVaTFiY3diUDJ5YW93MkRKVGIzUFFEVlhESGhvZlBpb1dB?oc=5",
-      "source": "TVRI News",
-      "pub_date": "Thu, 24 Dec 2026 16:14:47 GMT"
-    },
-    {
       "title": "Barantin Cegah 57.881 Risiko Hama dan Penyakit, Kawal Komoditas Senilai Rp1.175 Triliun Sepanjang 2026 - Badan Karantina Indonesia",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN055MVVjRndUdHNhWjJBOWtNUklhWUlGMWVKMnpyRDBscWYzY0Z6ekxlTUJrcl95MlVwTzlIb0hMRWN3UjNRZ2xHTEZ3ZGRkTmNZaXp6UkhSLVdheWc2Z1pyVDUwMFJDSVAyMDZnVlBNQzZfcVFVdE5MZ1k2TUVYQzBDU0hNVUMxeHhuWEFxZFR3aXJpMkhMamRJZV9OUTcwNXlnUUF0d3VjeXVYOE9XUE9pOUY2S1AzNTJ5NlNvZ2piUWMxOWlueW5laFRXeUYxbWJ6SXJB?oc=5",
       "source": "Badan Karantina Indonesia",
       "pub_date": "Tue, 22 Dec 2026 04:53:05 GMT"
     },
     {
-      "title": "Sejumlah Saham yang Menyeret Investor ke Pusaran Kerugian - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmFfWmc1N0hfeVd1UXZUOGpJQ3JDa1lpT2xsSnllNXN4ek9rZEJFMDA0VGVhSmNyZXZaOEFKazJ4UVZGVk4yMWVpT0dQSFpvTHAyQTY1bncyQXdQekp1Q1l2cDliOXBoekxsaWJNQUtZQThxaVNpYUhMZUFwSS16YWg4N1ltd0R5aExZakJuanVRcmJNaEE?oc=5",
-      "source": "investor.id",
-      "pub_date": "Thu, 24 Dec 2026 10:00:00 GMT"
+      "title": "Kaleidoskop 2026: MSCI dan Masa Penuh Tantangan Pasar Modal Indonesia - Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOElGamdBYmJHYlBXazJyd3JGa2xKQUx2QVlWajh1THZ1SENnYzZLZUNubTJ1SG90YjMtTHhoT0Zka01wSFBNVE5xWEtBSm1xRmRWUzlULVBSbmJINTdZUG1GR0h5M0VMUnpjN1hyUkl4bEN4YUFUdl9NalFtWEJfUzJkVlRLSFNNaXE1MFltZVgwSF9FcjUtQ3RPczRYV2hOaVJGSi1hQTc2RTUxQ2twRHFYNEdrenNta2l3WGJteXBMLXRjRk0w?oc=5",
+      "source": "Kompas.com",
+      "pub_date": "Fri, 25 Dec 2026 11:16:00 GMT"
+    },
+    {
+      "title": "Barantin Sulsel edukasi penumpang kapal ketentuan karantina soal komoditas wajib dilaporkan - ANTARA News Makassar",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWUhJUms5MXR1dHNVUnRQX28xUnpnQmF1UHBTa3NHcDFRbVNYSnVyRWlhWGQyU0RsdHhkQlItVjYzZVZYOC1YbDZwMFhnSVAyaG1iRndaMVNwaTB4amxhR0JMUXBnMDlOVllLM0hDQ2thaTV0UEhsTVZwenVUZGtLZVA2bmFnU3lFemNJQkV5T05WTmtXN3NLNHFxTlAwMXpyb3c5VnBJWVlvVzhPWTJJZXVNMW82OFhWeExoSVc2Y0RXSDcweVE1dTZZSDlmdjBJYi1R?oc=5",
+      "source": "ANTARA News Makassar",
+      "pub_date": "Fri, 25 Dec 2026 13:53:25 GMT"
+    },
+    {
+      "title": "Prospek IHSG Setelah Libur Natal, Peluang Window Dressing Masih Terbuka? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1MURxODY0bzI3NkVzbEgtcnhMakZSQWVxMS1OU3Z6U1dsdEY2eTFUc1hQOHpubXVzRDZhNFVoYm11eEs3OWVQR0FZT2FEWjM2S1ZvZWdJV2xVT1J4VGRrbk9vN3h0dw?oc=5",
+      "source": "TradingView",
+      "pub_date": "Fri, 25 Dec 2026 08:25:28 GMT"
+    },
+    {
+      "title": "Makin Dominan, Emiten Hermanto Tanoko Kuasai 37,5 Persen Saham Dextone - Emitennews.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenM0dFBOVWg4bmNhdTk3LVc2TTFoREFCNWI5X3FkOWFoZGIxMERNMkE2MjlXYlBKOVhxS0I1bkV1YWNZRU95SGFzMV90QTR1VWVkeWNZR3lHMTJFRS1qT3U4cllEUlFZcjhlZmtraHFxSDN4OHJIbkZoRUw5dzdNbEdWWlc3QnN5NUtfY2tGR3hqTDVNR3pPUXVIZWpxMG03a3c?oc=5",
+      "source": "Emitennews.com",
+      "pub_date": "Fri, 25 Dec 2026 11:06:00 GMT"
     }
   ],
   "ai_brief": {
@@ -660,8 +660,8 @@
     "regime": "Mixed / Sector Rotation",
     "summary": "Pasar Indonesia bergerak mixed / sector rotation dengan sorotan pada pergerakan komoditas global dan sensitivitas kurs USD/IDR.",
     "bullets": [
-      "IHSG berada di 5,189.20 (+0.05% harian, -0.51% 1 bulan) dengan kurs USD/IDR di Rp 18,347 (+0.91% 1M).",
-      "Komoditas acuan: Emas di $3,647.4/oz (+2.4% 1M) dan WTI Oil di $81.03/bbl (-1.2% 1M) — langsung memengaruhi margin emiten tambang, energi, serta eksportir RI.",
+      "IHSG berada di 5,189.20 (+0.05% harian, -0.51% 1 bulan) dengan kurs USD/IDR di Rp 18,425 (+1.16% 1M).",
+      "Komoditas acuan: Emas di $3,646.7/oz (+3.1% 1M) dan WTI Oil di $80.93/bbl (-3.3% 1M) — langsung memengaruhi margin emiten tambang, energi, serta eksportir RI.",
       "Rotasi watchlist IDX (1M): pemimpin penguatan di TLKM (+6.9% 1M), BBCA (+4.8% 1M); sementara tekanan terbesar di ANTM (-5.2% 1M), GOTO (-7.4% 1M)."
     ]
   }
