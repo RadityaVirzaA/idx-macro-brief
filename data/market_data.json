@@ -1,14 +1,14 @@
 {
-  "updated_at_wib": "30 Dec 2026 • 01:13 WIB",
+  "updated_at_wib": "31 Dec 2026 • 00:54 WIB",
   "macro": [
     {
       "symbol": "^JKSE",
       "label": "IHSG (IDX Composite)",
       "group": "Index",
       "unit": "pts",
-      "price": 5120.6,
-      "change_1d_pct": -1.32,
-      "change_1m_pct": -5.07,
+      "price": 5151.49,
+      "change_1d_pct": -0.43,
+      "change_1m_pct": -4.5,
       "high_1m": 5476.18,
       "low_1m": 5061.28,
       "sparkline": [
@@ -30,7 +30,8 @@
         5191.83,
         5186.45,
         5189.21,
-        5173.86
+        5173.86,
+        5120.6
       ],
       "currency": "IDR"
     },
@@ -40,12 +41,11 @@
       "group": "FX",
       "unit": "IDR",
       "price": 18458.0,
-      "change_1d_pct": 0.25,
+      "change_1d_pct": -0.02,
       "change_1m_pct": 0.59,
-      "high_1m": 18458.0,
+      "high_1m": 18460.9,
       "low_1m": 17852.4,
       "sparkline": [
-        18249.0,
         17852.4,
         18396.0,
         18020.3,
@@ -64,6 +64,7 @@
         18401.0,
         18449.0,
         18411.9,
+        18460.9,
         18458.0
       ],
       "currency": "IDR"
@@ -73,13 +74,12 @@
       "label": "Gold (COMEX)",
       "group": "Commodity",
       "unit": "USD/oz",
-      "price": 3563.1,
-      "change_1d_pct": -1.11,
-      "change_1m_pct": -2.8,
+      "price": 3529.5,
+      "change_1d_pct": -0.97,
+      "change_1m_pct": -3.72,
       "high_1m": 3801.8,
-      "low_1m": 3563.1,
+      "low_1m": 3529.5,
       "sparkline": [
-        3627.7,
         3679.5,
         3770.9,
         3783.3,
@@ -98,7 +98,8 @@
         3618.6,
         3646.7,
         3603.1,
-        3563.1
+        3564.2,
+        3529.5
       ],
       "currency": "USD"
     },
@@ -107,13 +108,12 @@
       "label": "WTI Crude Oil",
       "group": "Commodity",
       "unit": "USD/bbl",
-      "price": 79.26,
-      "change_1d_pct": -0.79,
-      "change_1m_pct": -3.81,
+      "price": 76.89,
+      "change_1d_pct": -2.58,
+      "change_1m_pct": -6.69,
       "high_1m": 86.99,
       "low_1m": 76.08,
       "sparkline": [
-        86.41,
         86.99,
         84.36,
         83.15,
@@ -132,7 +132,8 @@
         81.29,
         80.93,
         79.89,
-        79.26
+        78.93,
+        76.89
       ],
       "currency": "USD"
     },
@@ -141,13 +142,12 @@
       "label": "Copper",
       "group": "Commodity",
       "unit": "USD/lb",
-      "price": 5.43,
-      "change_1d_pct": 0.81,
-      "change_1m_pct": -0.49,
+      "price": 5.48,
+      "change_1d_pct": 1.78,
+      "change_1m_pct": 0.28,
       "high_1m": 5.62,
       "low_1m": 5.22,
       "sparkline": [
-        5.5,
         5.59,
         5.62,
         5.58,
@@ -166,7 +166,8 @@
         5.41,
         5.45,
         5.39,
-        5.43
+        5.38,
+        5.48
       ],
       "currency": "USD"
     },
@@ -175,13 +176,12 @@
       "label": "Arabica Coffee",
       "group": "Commodity",
       "unit": "USc/lb",
-      "price": 282.05,
-      "change_1d_pct": -2.0,
-      "change_1m_pct": 3.43,
+      "price": 282.9,
+      "change_1d_pct": 0.02,
+      "change_1m_pct": 3.74,
       "high_1m": 295.45,
       "low_1m": 267.25,
       "sparkline": [
-        267.25,
         270.35,
         275.35,
         271.95,
@@ -200,7 +200,8 @@
         295.45,
         293.15,
         287.8,
-        282.05
+        282.85,
+        282.9
       ],
       "currency": "USX"
     },
@@ -209,13 +210,12 @@
       "label": "S&P 500",
       "group": "Global",
       "unit": "pts",
-      "price": 7388.3,
-      "change_1d_pct": -0.41,
-      "change_1m_pct": 0.59,
+      "price": 7332.01,
+      "change_1d_pct": -0.83,
+      "change_1m_pct": -0.17,
       "high_1m": 7430.93,
       "low_1m": 6893.46,
       "sparkline": [
-        7404.2,
         7401.26,
         7405.98,
         7297.07,
@@ -234,7 +234,8 @@
         7378.44,
         7430.93,
         7418.97,
-        7388.3
+        7393.4,
+        7332.01
       ],
       "currency": "USD"
     }
@@ -244,11 +245,11 @@
       "symbol": "ANTM.JK",
       "name": "Aneka Tambang",
       "sector": "Energy & Commodities",
-      "price": 2470.0,
-      "change_1d_pct": -2.37,
-      "change_1m_pct": -9.52,
+      "price": 2500.0,
+      "change_1d_pct": -1.96,
+      "change_1m_pct": -8.42,
       "high_1m": 2800.0,
-      "low_1m": 2530.0,
+      "low_1m": 2470.0,
       "sparkline": [
         2730.0,
         2780.0,
@@ -268,7 +269,8 @@
         2550.0,
         2530.0,
         2530.0,
-        2550.0
+        2550.0,
+        2470.0
       ],
       "currency": "IDR"
     },
@@ -276,9 +278,9 @@
       "symbol": "INCO.JK",
       "name": "Vale Indonesia",
       "sector": "Energy & Commodities",
-      "price": 3600.0,
-      "change_1d_pct": 0.56,
-      "change_1m_pct": -2.7,
+      "price": 3540.0,
+      "change_1d_pct": -0.28,
+      "change_1m_pct": -4.32,
       "high_1m": 3900.0,
       "low_1m": 3450.0,
       "sparkline": [
@@ -300,7 +302,8 @@
         3540.0,
         3610.0,
         3580.0,
-        3550.0
+        3550.0,
+        3600.0
       ],
       "currency": "IDR"
     },
@@ -308,11 +311,11 @@
       "symbol": "ADRO.JK",
       "name": "Alamtri Resources",
       "sector": "Energy & Commodities",
-      "price": 2230.0,
-      "change_1d_pct": -5.91,
-      "change_1m_pct": -9.72,
+      "price": 2260.0,
+      "change_1d_pct": -5.04,
+      "change_1m_pct": -8.5,
       "high_1m": 2610.0,
-      "low_1m": 2320.0,
+      "low_1m": 2230.0,
       "sparkline": [
         2470.0,
         2600.0,
@@ -332,7 +335,8 @@
         2380.0,
         2370.0,
         2370.0,
-        2380.0
+        2380.0,
+        2230.0
       ],
       "currency": "IDR"
     },
@@ -340,11 +344,11 @@
       "symbol": "MEDC.JK",
       "name": "Medco Energi",
       "sector": "Energy & Commodities",
-      "price": 1080.0,
-      "change_1d_pct": -2.7,
-      "change_1m_pct": -11.48,
+      "price": 1090.0,
+      "change_1d_pct": -2.24,
+      "change_1m_pct": -10.66,
       "high_1m": 1295.0,
-      "low_1m": 1110.0,
+      "low_1m": 1080.0,
       "sparkline": [
         1220.0,
         1245.0,
@@ -364,7 +368,8 @@
         1125.0,
         1110.0,
         1110.0,
-        1115.0
+        1115.0,
+        1080.0
       ],
       "currency": "IDR"
     },
@@ -372,9 +377,9 @@
       "symbol": "TLKM.JK",
       "name": "Telkom Indonesia",
       "sector": "Tech & Telco",
-      "price": 2180.0,
-      "change_1d_pct": 0.0,
-      "change_1m_pct": 4.81,
+      "price": 2170.0,
+      "change_1d_pct": 1.4,
+      "change_1m_pct": 4.33,
       "high_1m": 2200.0,
       "low_1m": 2070.0,
       "sparkline": [
@@ -396,7 +401,8 @@
         2170.0,
         2160.0,
         2180.0,
-        2140.0
+        2140.0,
+        2180.0
       ],
       "currency": "IDR"
     },
@@ -404,9 +410,9 @@
       "symbol": "ISAT.JK",
       "name": "Indosat Ooredoo",
       "sector": "Tech & Telco",
-      "price": 1400.0,
-      "change_1d_pct": 4.48,
-      "change_1m_pct": 0.0,
+      "price": 1390.0,
+      "change_1d_pct": 0.72,
+      "change_1m_pct": -0.71,
       "high_1m": 1470.0,
       "low_1m": 1330.0,
       "sparkline": [
@@ -428,7 +434,8 @@
         1330.0,
         1330.0,
         1340.0,
-        1380.0
+        1380.0,
+        1400.0
       ],
       "currency": "IDR"
     },
@@ -460,6 +467,7 @@
         24.0,
         24.0,
         25.0,
+        25.0,
         25.0
       ],
       "currency": "IDR"
@@ -468,9 +476,9 @@
       "symbol": "ICBP.JK",
       "name": "Indofood CBP",
       "sector": "Consumer & Retail",
-      "price": 7025.0,
-      "change_1d_pct": 1.44,
-      "change_1m_pct": -1.75,
+      "price": 6975.0,
+      "change_1d_pct": 1.45,
+      "change_1m_pct": -2.45,
       "high_1m": 7275.0,
       "low_1m": 6675.0,
       "sparkline": [
@@ -492,7 +500,8 @@
         6850.0,
         6925.0,
         6925.0,
-        6875.0
+        6875.0,
+        7025.0
       ],
       "currency": "IDR"
     },
@@ -501,7 +510,7 @@
       "name": "Sumber Alfaria (Alfamart)",
       "sector": "Consumer & Retail",
       "price": 1055.0,
-      "change_1d_pct": -2.76,
+      "change_1d_pct": 0.0,
       "change_1m_pct": -3.21,
       "high_1m": 1090.0,
       "low_1m": 995.0,
@@ -524,6 +533,7 @@
         1040.0,
         1075.0,
         1085.0,
+        1055.0,
         1055.0
       ],
       "currency": "IDR"
@@ -532,9 +542,9 @@
       "symbol": "BBCA.JK",
       "name": "Bank Central Asia",
       "sector": "Financials",
-      "price": 5975.0,
-      "change_1d_pct": 0.42,
-      "change_1m_pct": 0.42,
+      "price": 6050.0,
+      "change_1d_pct": 0.83,
+      "change_1m_pct": 1.68,
       "high_1m": 6175.0,
       "low_1m": 5600.0,
       "sparkline": [
@@ -556,7 +566,8 @@
         5975.0,
         5975.0,
         5950.0,
-        6000.0
+        6000.0,
+        5975.0
       ],
       "currency": "IDR"
     },
@@ -564,9 +575,9 @@
       "symbol": "BMRI.JK",
       "name": "Bank Mandiri",
       "sector": "Financials",
-      "price": 4000.0,
-      "change_1d_pct": 1.27,
-      "change_1m_pct": -3.15,
+      "price": 4040.0,
+      "change_1d_pct": 1.76,
+      "change_1m_pct": -2.18,
       "high_1m": 4130.0,
       "low_1m": 3760.0,
       "sparkline": [
@@ -588,69 +599,70 @@
         3950.0,
         3960.0,
         3950.0,
-        3970.0
+        3970.0,
+        4000.0
       ],
       "currency": "IDR"
     }
   ],
   "headlines": [
     {
-      "title": "Kementan Gandeng PTPN I dan Cornhouse B.V. Belanda untuk Perkuat Hilirisasi Jambu Mete - pertanian.go.id",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pdFB0U1RKcUdzUUszLXNDU1pTZUNhS0JVUFR4M2pqSFdfZzlvbHd6dGlzVVNJcHNRNEYwc0dsc28zdmR3elduSEZROENzRlU?oc=5",
-      "source": "pertanian.go.id",
-      "pub_date": "Tue, 29 Dec 2026 08:08:25 GMT"
+      "title": "Ekonomi: Presiden Prabowo optimistis rupiah menguat, mengapa lembaga ekonomi memperkirakan sebaliknya? - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82LTFDVVdiWXFneGxHamc0OE9EUEZ0R1Jhc0hPcFhIcWVFWUJiNkwxWTl6b3JfUzdOX0ZETUwwMm15eEZLdVdYb2kzMk1HUFdkcTB3clN6SEw0WUlubENRZ2ln0gFnQVVfeXFMUGpRUlViLURnTWRIcTl1ZjQzUExldUtiRDV3MWdhd3htVlgzbWtvZ2dlMXl6QlZnTXJUeUlmZW9CdVJ3VnRwNG1FM0hkY0VDUUZaemx6MU85NVZkNDkzcUp2VTg3aXhXYw?oc=5",
+      "source": "BBC",
+      "pub_date": "Wed, 30 Dec 2026 04:47:08 GMT"
     },
     {
-      "title": "IHSG vs S&P 500: IHSG 11 Kali Turun ≥20% sejak 1990, S&P 500 Hanya 4 Kali - Ajaib",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FMmYxWC16ZjZreHFzOXBqZmhRaVo4eWNUVE5nYm1hS1JZc2tiTnR3aThiZnZ4SWgyTTY2RVhiM0diYXlOdkZmbV9pYWl6MlNkc1BTdjg4aTJrM2RMWXQ3NGpLdEhIYnc?oc=5",
+      "title": "IHSG Tutup 2026 di 5.151, Ini Rapor Lengkap Pasar Modal - Bareksa.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeVVjLUF0SExSc01udVRWR0h5bnQzYjF0eUJCRmloQ2RkV2JBR3E5R1RQRVV6dlRrTlFzYWp6SjJoaDlyOFJmTm5GQlZUd2w0YVM5dXpYY1FBVTYtOWxZR3RHVHNYX0lZZUhJVFA5amNvQWJWOENHbDdYSi1EdUM1RkVOTGpOdXVfSVlxeEM5ZThPTEF5aERLdTE5MjF3d2hURXJj?oc=5",
+      "source": "Bareksa.com",
+      "pub_date": "Wed, 30 Dec 2026 13:56:36 GMT"
+    },
+    {
+      "title": "🫴 IHSG Recap 2026: MSCI Turbulance and Oil Crisis - Stockbit Snips",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmJ1cjBUcXBMWXVWZW9GMGFETGJQb0JhTDF5cFJSWVZnYnZLU0w2b2ZpNEZISXJxWHFOcWVJVkVoa0NxNXVQeGRlNW5KMDhFa2RneXNjM2pGZzJXQWlMSGdScXZpQmxvUFZfXzgyS05lNXVsR1FpdDlEQmIweVZ2VlhMWnRkdXpLaXFOak5oWHQ0Zw?oc=5",
+      "source": "Stockbit Snips",
+      "pub_date": "Wed, 30 Dec 2026 12:31:14 GMT"
+    },
+    {
+      "title": "IHSG Anjlok 40,4% Sepanjang 2026: Reformasi BEI, Sorotan MSCI hingga Tekanan Suku Bunga Global - Ajaib",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0hUMW1JaVlFOWpuTlJ3RDFEWkx0VVhTR0pTVFVhQUlQOF9ENTNzczVtb212TXJKV0ZULWFCZURVYzRxZk9WNFVadVA3MjRQUVpvc0xxRzZIRzU3VEpaM2xrWnMxaUYwNllKZ2s0bE9hc0EybnY0bTBVN0NLZVpReWEyWUd1cU1T?oc=5",
       "source": "Ajaib",
-      "pub_date": "Tue, 29 Dec 2026 10:20:37 GMT"
+      "pub_date": "Wed, 30 Dec 2026 15:53:53 GMT"
     },
     {
-      "title": "Video: 2026, Bursa Saham RI \"Merana Dihantam\" MSCI - CNBC Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2RBOUtQM2FLZ1NlTHhTS1l5VEJNdjVCTm5FWTlNYUo0MW5rTWpBX2s4LXhLejItVDZpd3hKck05aVVPZ2wxaUNiWmlPN2Q1U01uRGpiOGtMOWVBNWpBYThURExIbi1RR0dzVVFvZ0UwR2tMTkVsNU9pZDNhcmE1WUtKcV9oZzBGZFNCUzBwZEotSEVBZVFSbGJKRjlWaFktcENBRGoyY2RBamhs?oc=5",
-      "source": "CNBC Indonesia",
-      "pub_date": "Tue, 29 Dec 2026 09:00:05 GMT"
+      "title": "IHSG Ditutup Menguat di Penghujung Tahun - Kompas.id",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZeHZraVNXRS03T0lpN0sxOVlBU2RlSHUxQjhCaktZTVhkbER5YnViRnZEMVJybWUzdUp1VGVIcG1KSjJrcEc1U2puOVI2dFpCT1Jzdl80ZlZfUmFxUVVrOHVMTHpSY3NzMzYwWU9fU1IzbThYdmkxNQ?oc=5",
+      "source": "Kompas.id",
+      "pub_date": "Wed, 30 Dec 2026 13:08:39 GMT"
     },
     {
-      "title": "IHSG Tumbang 1,03%, Asing Justru Mencatat Net Buy Rp 1,15 Triliun, Selasa (29/12) - Pusat Data Kontan",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGtxbGp6N2hpdkxDVk9UZmZLQ3E1YW0zcG1ranVlT0daR1oxSkhhLURTVUhCN28wV2otVnlUZXNWUjgxc1YwUWdzWHdVck15eTdrR2wtQ0puRWNtUG5uR1FVWWowTVhnQi0yRDJSUUdIRHJncVIxWGc4UXV5RGNqUENGOC1KeFVvaUtpRmNMdEsteVNTOUQyWmlTVENYME9LdG1lVC0yZkUyc3NLdXc?oc=5",
-      "source": "Pusat Data Kontan",
-      "pub_date": "Tue, 29 Dec 2026 11:44:26 GMT"
-    },
-    {
-      "title": "WIKA Lepas Seluruh Saham Bandara Batam, Angkasa Pura dan Investor Korea Ambil Alih - Pasardana",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOXZqc0FWMnJyQkRaQXE1dGdCSWEzamVDOXNGYjd0cWkxa3BBbGgtQmlqSW5rdVRiaW0zSmw4Q1Y5SjNfLVA3SEFoUlRUZk5yYjU5QWJLWVFwTUFpRVJqeE5MZFA3WW1oZW1vS3RNbFZMaWxjNlZxcEtJYnFyMldxRlp1azNqck5CY3dZRS1vV3EyYzQxTjlTWFlZa3VQdnVwNXpsSWFzbzJRb0VTRXFQMGVBRWhOdkJwa3c?oc=5",
+      "title": "IHSG Anjlok 41% di 2026, BEI Genjot Reformasi Pasar Modal Jelang 2027 - Pasardana",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRERmLWRqb1Q4OHVSNWxaOVhzenJOWU9xbzVVZFFJSmJ3d1hMaDlpVkNXclRjNGNrdmhSY1RCUTZjVVdFcHV2NFQwY2M4bFlESWxLVmsxWWRZYlBiM3hpX0YwcTVobVpYWlRadkxVN25xTnhKbHlreGs3WnVaMTdiUVBSMWpCREhYT0puXzNDcTM3OWFkcXlGQzBjaTM5YkJUVXlnSW84dw?oc=5",
       "source": "Pasardana",
-      "pub_date": "Tue, 29 Dec 2026 08:26:00 GMT"
+      "pub_date": "Wed, 30 Dec 2026 15:32:00 GMT"
     },
     {
-      "title": "Reaksi Pasar Saham terhadap Penerbitan Sukuk Korporasi di Indonesia Sebelum dan Selama Siklus Penurunan Ekonomi - Universitas Airlangga",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUZsdVFyOGJMTTllLXhvcE05NWJoMXlFSzcyaGVLY1p2VGZBamtQc21Lc1hNYTJpSWNIbzlDQ08wckVTVi0taDVPbXNtc2l1QzFoX1VzUVJMRUhTbXF3Q2Jlbi1OUnJGSkROMkRpUi1ia08wQ183X05UbVRLSTVnalI4dmEyaWFHcVVqbDJSTXJTWEVXRE8zWXlsN0pmUVMyR05GY29hQzk5ZmRHRDlGRnNwVGlTRTVKTXQxbWJ1OWgxRmRKYWdzWjR1QVY?oc=5",
-      "source": "Universitas Airlangga",
-      "pub_date": "Mon, 28 Dec 2026 09:37:04 GMT"
+      "title": "Jaga Stabilitas Rupiah, Pemerintah Terus Perkuat Bauran Kebijakan dan Ketahanan Ekonomi Domestik - - Kementerian Koordinator Bidang Perekonomian Republik Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFFpNmw2NVRDV2tfTFNibkt0YUpsaERwMXNsWi1oVTZwU3RfZFg1cDI5ZTJwTUxGWEhhRFRpZjQ2ZmZ3Q0kyeHo0VVJoMFpJT3lqRWprcVM4azMwSUdMLW5wakZ5WC1oS19RTDhRRHFqb3BzVTl1QUdudDlwWG1SMUNFS0x5cGtDZGVmd3hNaVhRaFNaT2J1ak9DandQcC1wRHkzdTBUbFZIYnM1bW54bzAzSFJmcW1zanN4Ql82c1ktUHpoRlBxdHh2SGhHczdCUjBYUmtuTQ?oc=5",
+      "source": "- Kementerian Koordinator Bidang Perekonomian Republik Indonesia",
+      "pub_date": "Wed, 30 Dec 2026 03:05:00 GMT"
     },
     {
-      "title": "Ini Tiga Skenario Pergerakan IHSG 2027 - TopBusiness.id",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRTctTzNvNUZkaGdGUERYV3ZJLTl4TUphVHlSSWxRNXNwY1FOU1NNenY1VnJCT3JHRzdQODNtOW1FRlJFY2NUZ2t0MkFQVEpSS2VCWWhtSVpoZzlQOXBlS1gwTkxBSzFBY3FYTWFac0hYOXRoT3NScFBJc19nT0dJaWFUSQ?oc=5",
-      "source": "TopBusiness.id",
-      "pub_date": "Tue, 29 Dec 2026 09:05:00 GMT"
-    },
-    {
-      "title": "Aturan PPh Final Transaksi Saham & Dividen 2027 - Maybank Trade ID",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3ZIOUhrZEF2S0NSN0NvYXo3SkVheGxFQ1hiaVh2WU51TzdhR0NmelBmOW82UjR3Wm9zb3NnZ3JJd09sYV9kMGRNa0hXUFcxcUNSSFFMbWhDbWZqVnh1SFRRY0lWNzQwTzFHenI0M3JSdEpvTWFNQ2NLX0RyQmhlTzFWRDJKek9zazM0VA?oc=5",
-      "source": "Maybank Trade ID",
-      "pub_date": "Tue, 29 Dec 2026 08:31:00 GMT"
+      "title": "Penampakan IHSG Akhir Tahun 2026 Ditutup Hijau - CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZUtxWmNDWlRJR2E2c3liR04yQ3RIcF9SdXhlX0JYaDhteEQweVNURFVzWnlvRUdTb0FnWWJBdkRkQWhlaUYyMGw1eG8ySkp2YU5NUDJKb3JRR3Z1TndpeFN5aFNodUhMeUZLX2U0TnU2V3NrYjlQUEFxMkFvY1Jja3h4QUVxWTZUZWdmR0x4UDZQQXR6VU10UEY2d2tmaXlCVU01TEduMmltZWpW0gGyAUFVX3lxTE52Sl9WREQ2Y2FNdkNGSFlMUHNFMXZnd0dtczhBRG9fcWctWkM0SEZoWnQ5N0xRSzgwb1FqRUYzQWFBVTEyTjE3c2Nmd09QQldMTmUyU1pwQ3gwbExKWnI3OTBoM1U2RlNyUVRjUWNtamlvNGdWTDQ4MTJMZmVUUVVYSV90bjV2MnIyUlZyMzFpRzlxVzZ6anFXQWdNTFZNVVhpYUNYMkxpYm1oVEJOSFlXTWc?oc=5",
+      "source": "CNBC Indonesia",
+      "pub_date": "Wed, 30 Dec 2026 10:58:21 GMT"
     }
   ],
   "ai_brief": {
     "mode": "quantitative-engine",
-    "regime": "Cautious / Defensive",
-    "summary": "Pasar Indonesia bergerak cautious / defensive dengan sorotan pada pergerakan komoditas global dan sensitivitas kurs USD/IDR.",
+    "regime": "Mixed / Sector Rotation",
+    "summary": "Pasar Indonesia bergerak mixed / sector rotation dengan sorotan pada pergerakan komoditas global dan sensitivitas kurs USD/IDR.",
     "bullets": [
-      "IHSG berada di 5,120.60 (-1.32% harian, -5.07% 1 bulan) dengan kurs USD/IDR di Rp 18,458 (+0.59% 1M).",
-      "Komoditas acuan: Emas di $3,563.1/oz (-2.8% 1M) dan WTI Oil di $79.26/bbl (-3.8% 1M) — langsung memengaruhi margin emiten tambang, energi, serta eksportir RI.",
-      "Rotasi watchlist IDX (1M): pemimpin penguatan di TLKM (+4.8% 1M), BBCA (+0.4% 1M); sementara tekanan terbesar di ADRO (-9.7% 1M), MEDC (-11.5% 1M)."
+      "IHSG berada di 5,151.49 (-0.43% harian, -4.50% 1 bulan) dengan kurs USD/IDR di Rp 18,458 (+0.59% 1M).",
+      "Komoditas acuan: Emas di $3,529.5/oz (-3.7% 1M) dan WTI Oil di $76.89/bbl (-6.7% 1M) — langsung memengaruhi margin emiten tambang, energi, serta eksportir RI.",
+      "Rotasi watchlist IDX (1M): pemimpin penguatan di TLKM (+4.3% 1M), BBCA (+1.7% 1M); sementara tekanan terbesar di ADRO (-8.5% 1M), MEDC (-10.7% 1M)."
     ]
   }
 }
