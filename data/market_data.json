@@ -1,5 +1,5 @@
 {
-  "updated_at_wib": "01 Jan 2027 • 01:00 WIB",
+  "updated_at_wib": "02 Jan 2027 • 01:25 WIB",
   "macro": [
     {
       "symbol": "^JKSE",
@@ -40,13 +40,12 @@
       "label": "USD / IDR",
       "group": "FX",
       "unit": "IDR",
-      "price": 18491.0,
-      "change_1d_pct": 0.1,
-      "change_1m_pct": 0.77,
-      "high_1m": 18491.0,
+      "price": 18418.0,
+      "change_1d_pct": -0.32,
+      "change_1m_pct": 0.93,
+      "high_1m": 18478.0,
       "low_1m": 17852.4,
       "sparkline": [
-        18396.0,
         18020.3,
         18378.7,
         18381.1,
@@ -65,7 +64,8 @@
         18411.9,
         18460.9,
         18473.0,
-        18491.0
+        18478.0,
+        18418.0
       ],
       "currency": "IDR"
     },
@@ -74,9 +74,9 @@
       "label": "Gold (COMEX)",
       "group": "Commodity",
       "unit": "USD/oz",
-      "price": 3593.7,
-      "change_1d_pct": 1.7,
-      "change_1m_pct": -1.97,
+      "price": 3588.9,
+      "change_1d_pct": 1.56,
+      "change_1m_pct": -1.07,
       "high_1m": 3801.8,
       "low_1m": 3533.6,
       "sparkline": [
@@ -99,7 +99,7 @@
         3603.1,
         3564.2,
         3533.6,
-        3593.7
+        3596.7
       ],
       "currency": "USD"
     },
@@ -108,9 +108,9 @@
       "label": "WTI Crude Oil",
       "group": "Commodity",
       "unit": "USD/bbl",
-      "price": 80.94,
-      "change_1d_pct": 6.0,
-      "change_1m_pct": -1.77,
+      "price": 80.64,
+      "change_1d_pct": 5.61,
+      "change_1m_pct": -6.68,
       "high_1m": 86.99,
       "low_1m": 76.08,
       "sparkline": [
@@ -133,7 +133,7 @@
         79.89,
         78.93,
         76.36,
-        80.94
+        80.87
       ],
       "currency": "USD"
     },
@@ -142,10 +142,10 @@
       "label": "Copper",
       "group": "Commodity",
       "unit": "USD/lb",
-      "price": 6.05,
-      "change_1d_pct": 11.38,
-      "change_1m_pct": 10.77,
-      "high_1m": 6.05,
+      "price": 6.03,
+      "change_1d_pct": 10.98,
+      "change_1m_pct": 9.56,
+      "high_1m": 5.98,
       "low_1m": 5.22,
       "sparkline": [
         5.62,
@@ -167,7 +167,7 @@
         5.39,
         5.38,
         5.43,
-        6.05
+        5.98
       ],
       "currency": "USD"
     },
@@ -176,9 +176,9 @@
       "label": "Arabica Coffee",
       "group": "Commodity",
       "unit": "USc/lb",
-      "price": 281.35,
-      "change_1d_pct": -0.85,
-      "change_1m_pct": 3.17,
+      "price": 273.55,
+      "change_1d_pct": -3.59,
+      "change_1m_pct": 2.36,
       "high_1m": 295.45,
       "low_1m": 267.25,
       "sparkline": [
@@ -201,7 +201,7 @@
         287.8,
         282.85,
         283.75,
-        281.35
+        282.0
       ],
       "currency": "USX"
     },
@@ -210,9 +210,9 @@
       "label": "S&P 500",
       "group": "Global",
       "unit": "pts",
-      "price": 7235.6,
-      "change_1d_pct": -1.31,
-      "change_1m_pct": -1.49,
+      "price": 7265.61,
+      "change_1d_pct": -0.9,
+      "change_1m_pct": -1.87,
       "high_1m": 7430.93,
       "low_1m": 6893.46,
       "sparkline": [
@@ -235,7 +235,7 @@
         7418.97,
         7393.4,
         7331.44,
-        7235.6
+        7265.61
       ],
       "currency": "USD"
     }
@@ -608,51 +608,51 @@
   "headlines": [
     {
       "title": "Operasi Patuh Nataru, Karantina Kaltim Perketat Pengawasan Lalu Lintas Komoditas di Pelabuhan Loktuan Bontang - Badan Karantina Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbHlFLU5HQXNJM1hNQkh1THBBQ280YzNod3BIVnlDdDBmZXdiS0stUFotOWp2WFBzM0hneFd4S2I3cG5xUElyVWE2bWVIYm1sUmxGVWljM2R4ZGhSN0FfY0hKWk42NlI2al92ajdiU3dfWU5FUVB2c1c4RkZyNFUtU2hjSXA1ajJYbTQzcHdJSDlJNkpTVi0zZHkzZ0FGdnhvNTNZZ0Nzd1VDVUtaZDJFS2tuUFlMUENsazdMc05RaGhaaUtlSTB2QkM2NFA0a1hMMkRfQktKbG5wVzZOZXhBd1lyQ1NsZDlRcDAwNkJRcmFMeTRRd2Fha2NqOA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdDdDTk4ybHRSR3gyOWpFSlNoeTRTMDM4SlB1UkNxN28xZV9DcHNiVVFTSXJBNkdyUGhOUjgwRksxZ2JNbURyYkxZc3FOa3Y3MmNHR2FZRTJLa2dOcGtrSXBBY0hUU1QteEhWX2RoVUpfRTlaNTRzNEFZOEpDT0tBR1NaVkM3T0YybE1qUGdSY05qUnBXeFc3NEtGS3h5enJCUjNORjd6Wms0MldER1BVLVJKWEc1bTI5Rk9kaE54VlFRTXFzQXE5OEVGMG1HZWxRVnYyTGR2NklGMFhadDliSTdnNk1mckJaSHI5VXlmWnNUT0E?oc=5",
       "source": "Badan Karantina Indonesia",
-      "pub_date": "Thu, 31 Dec 2026 11:45:23 GMT"
+      "pub_date": "Fri, 01 Jan 2027 03:26:05 GMT"
     },
     {
-      "title": "Rupiah Tertekan, Guru Besar UMY Soroti Tantangan Ekonomi Indonesia Sepanjang 2026 - UMY",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mSkdKUFE3OTlXZFdta2p6NVRkcl81cW56ZGVBQ2htYWFaRzRzZnlabkphV0pNVElocVZjb21UWFJHYnlpUDU3WHFidTh4ZkJZaFE3ektsVExNM0JMSTNZ?oc=5",
-      "source": "UMY",
-      "pub_date": "Thu, 31 Dec 2026 03:24:00 GMT"
+      "title": "MSCI Uji Kepercayaan Investor terhadap Pasar Saham Indonesia - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PanMwS0xWLXJjR3hEMllmMnE3MTMwZzdvUkV2VXNDMDRVSmNubmxiVnVVYkdaMU84Z0JrX0pSUW9VSWJkMHJHNUZvcWowdnZBMXlDTnN5Q3l1WjVDbjdjU0t3?oc=5",
+      "source": "cwibc.co.id",
+      "pub_date": "Fri, 01 Jan 2027 12:09:59 GMT"
     },
     {
-      "title": "Daftar Indeks Saham Global yang Jatuh selama 2026, Indonesia Terparah - Databoks",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMnhmNkJISjhqVGhDZVVaRnNfNE9ObE9WSkJMZWVhdXkwQVpTWDdqZUtXcDhobG1sZkRVamwtTUVGZFUtNlZzMC04TEp4eWxpNUFWck41aTBHdlc5Vmwta1VoTkZ6T3RDcWZvR0Z1YmJHR29DZm55MXZtaUVMb3FwRGd3c2NMUENHUlA5cTBNZHFucmJOMTNEUy1LWTdxbHprNlpiSG0xUUl0RE9WdVlHcWxSa214dDk3S3hwUzNnN1ctbFE2RHZaNVdn?oc=5",
-      "source": "Databoks",
-      "pub_date": "Thu, 31 Dec 2026 06:11:00 GMT"
-    },
-    {
-      "title": "Indonesia Siapkan Bursa Komoditas, Ini Manfaat bagi Pelaku Industri - Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUF4OUozNG9wZXAxUkIzSzV1N3ZSdVdGRVc0TEpES0JZYkpKZkFJejdtZEx4WnhEbzBzdklYSUVveVc4UFMySWJJNk9OVlh6Y2U1Rzg4M1B0bmh5NFIzaHlzcTVZNno1aDJ2NkN6eHdNdjRDMTZmOGoyQ2xLNlZLWExuTXNMLVV4Tmh6WmgxTEtobkdzeU9Vd2pGdGR0ak0wR0pCMldEdlNlcFZmTmtOcm9fOWxuamRw?oc=5",
-      "source": "Kompas.com",
-      "pub_date": "Thu, 31 Dec 2026 11:02:00 GMT"
-    },
-    {
-      "title": "Kinerja Bursa Saham RI di 2026: Gelap! - CNBC Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVdjbUxWaUdyd283Y3lQS3ZpOTZfRW5tMGtqWFJNZUN3Tm9vRWJiRl82LUdPdW1CUjN6RUo5a0ZFTFRRT0tpeXRqc2EzWlBuWm04Mm5JX2dUWE5DNFZDLTJCOXdNR2hNQWczMXR1b0JxWkxkSjRwVDRLSkJERXNiemRMNU5KQ2hUMHE0LU1kSjNFYTJ4d21PQmxrRGdPeWV5V0ZV?oc=5",
-      "source": "CNBC Indonesia",
-      "pub_date": "Thu, 31 Dec 2026 06:45:29 GMT"
-    },
-    {
-      "title": "Saham BBCA Diborong Asing Rp514,5 Miliar di Hari Terakhir Perdagangan 2026 - Ajaib",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalR6bkEzNmlqeE5QdTZnRVNWN1J0c2F1UnZRTXY0N2dSb0g3OWlwWHVRWmJyYTJEQy13Ykt4MWRzWHFHWjlLRjVkNW1uQVNkVm5LTmJxSXJEaWZkVUpaZXdPWUg2LVUwMlRyMlNsTDd3alZheXB4azFNN003Mm9uVkZEMTNkNGZwcHIyT0hkeGdqOUVi?oc=5",
-      "source": "Ajaib",
-      "pub_date": "Thu, 31 Dec 2026 07:21:52 GMT"
-    },
-    {
-      "title": "Ruang Pemulihan IHSG Belum Agresif di Semester I-2027, Ini Sebabnya - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jMjdkYm5aZzhfcTRoOG13Z09wNmNrOVBsSlNsOGh0ZXpIYmU3MGpMbFZCcFAtWlRmeXowT2FhTG40MFZpc2ZIeW0wM0x6eTdvY2NfSXRLcHU1OXVsQk05QVhLSUFtZw?oc=5",
+      "title": "Cek Jadwal Pembagian Dividen Resorce Alam Indonesia (KKGI) Rp 25 Per Saham - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nd01kQlJlZDhIazdjLW1FTlFTdEpqamtpOGZtY1RIRDdvUHlKSkNWbFd5Y185Zk5IYUZmMVJkTTBPZEdrQmFHMmxCdkhDcEo3N0ZLOWVhb2N6LVZnNktTSjQwNjdHZw?oc=5",
       "source": "TradingView",
-      "pub_date": "Thu, 31 Dec 2026 08:36:33 GMT"
+      "pub_date": "Fri, 01 Jan 2027 04:19:08 GMT"
     },
     {
-      "title": "Pasar Saham Masih Dibayangi Risiko, Begini Proyeksi IHSG pada 2027 - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeHphekhtN2M1TjJVMHowU09UNGdUcHpETHZxRUpLTURjX3VYRDVqeEFCVXF1d2hxUEJjV3JtOGpZVVNmUlRSMFBoU2RYbHAwcUJDZ1FORjVNQWVod0N5MG55OXBLLUpCOUxHRWFwUDUya2EzR3NXRzdKQklIWWhzZ055ZDFMSWctZDh6RHFzMURsYnRhTk5vbkQyTWVNQl9TcHMw0gGbAUFVX3lxTE5aREtwRkRsWlpNMzRPNXp3RnBDdFdCYm5wbEJHa3dodnRLLUx4Vml4YVhSQUJQbllDQTU4TzQ2NUR2RDFLZjZWNmJRMkRmZDVNbDBINGhqMmVRaWR5SVp4WV81REFReUFhOVVHQnhhOHNZdk12MG85Y0JyRFBqWjdSU1d0UkZXVkd0c2FsNzlQNUQ4d0h5VVZGTkNB?oc=5",
-      "source": "kontan.co.id",
-      "pub_date": "Thu, 31 Dec 2026 08:53:21 GMT"
+      "title": "2027: Pasar Saham Indonesia Masih Rawan Gejolak - Tempo.co",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sUk9WaG9PcVVUbFlUc2M5T2R5UXFFVFJYSU82a2x6RFNaZjA3T1loa2N1b1VaenNmQTIzYTBUeXRsaHJDX0lxRDVUeHhiWHN2azJIaWJMVmd3MkJuaFhXUm5iLUR3VEdzcGw1cFkzQQ?oc=5",
+      "source": "Tempo.co",
+      "pub_date": "Fri, 01 Jan 2027 05:00:00 GMT"
+    },
+    {
+      "title": "Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027 - CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakJCanAwcFVzZnBuTlp1aGlXclFJZDN6dXJqQkVKR0NDVDRFajB5U0R3Xzk0d1NhNjJ0TWRVS0tfY21qQWUxMkt5Yk1NTkQtQXdtTmtmY0EzeGVXaFNHTDdVc3kybFhMY2VUbWJMcWxSSm5ZcFZhU0ZpMUU0ZEl2SDg0b2E0Y3NRZGd6dEYtRWxTSmNsMjlpbFpWUms0LVpWWVBOU2xUcGhIQV9PM3EydjJWNDgyaU5oQzFTQjVuam1KVjAyZG1aZA?oc=5",
+      "source": "CNBC Indonesia",
+      "pub_date": "Fri, 01 Jan 2027 06:00:26 GMT"
+    },
+    {
+      "title": "Ekonomi: Presiden Prabowo optimistis rupiah menguat, mengapa lembaga ekonomi memperkirakan sebaliknya? - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82LTFDVVdiWXFneGxHamc0OE9EUEZ0R1Jhc0hPcFhIcWVFWUJiNkwxWTl6b3JfUzdOX0ZETUwwMm15eEZLdVdYb2kzMk1HUFdkcTB3clN6SEw0WUlubENRZ2ln0gFnQVVfeXFMUGpRUlViLURnTWRIcTl1ZjQzUExldUtiRDV3MWdhd3htVlgzbWtvZ2dlMXl6QlZnTXJUeUlmZW9CdVJ3VnRwNG1FM0hkY0VDUUZaemx6MU85NVZkNDkzcUp2VTg3aXhXYw?oc=5",
+      "source": "BBC",
+      "pub_date": "Wed, 30 Dec 2026 04:47:08 GMT"
+    },
+    {
+      "title": "Jadwal RDG Bank Indonesia 2027, Penentu Arah BI Rate dan Stabilitas Rupiah - Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVl6ZkdaaVBGaVFsWGtrUFBIb2hjM0hMbWdfalVPZUlpczZnSV96NkdIeE05OGlESERIZThjcThhamgwVnl4RndtTDU0ZlI0Um1TdVpod2ZuVDYwZmJuWGtDRTZvRDlGdVotci1fZ3NCWVIxaDJZQTVlWUFnbHdpY25sLXBPNXlwLVllVzhFeGxjaXJRajJNeUYtaDRhWmxEVjhQWFNUaFAxUlE4cFl3Z0ZTdWZ2VXF4YW9VLVgxRG9jUQ?oc=5",
+      "source": "Bisnis.com - Ekonomi",
+      "pub_date": "Fri, 01 Jan 2027 18:00:17 GMT"
+    },
+    {
+      "title": "Saham AS Ramai Diburu, Pengamat Justru Bilang Saatnya Beli Saham Indonesia - KONTAN",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdlBfVFdINkFXTXVUbkFZbEF1VzY2WmpFWXpjUVZqN1R2WnZtbzVnRVhSUkJvbE1Ya2Q4V3NEb0dBSVRtTDY0RFNJOUJ2OUNtXzI1RTJpU0FiblRublR5b05EQUpwN0t0dFdwemF3MmFHMEpueTVTTjRYbVl6Z19RZkhEaGoyZEVkQk5mNF9Na1d6NXZ2WWQ2bm16YjBfUEtmT2MxRXpSLXJSejg?oc=5",
+      "source": "KONTAN",
+      "pub_date": "Thu, 31 Dec 2026 22:15:27 GMT"
     }
   ],
   "ai_brief": {
@@ -660,8 +660,8 @@
     "regime": "Mixed / Sector Rotation",
     "summary": "Pasar Indonesia bergerak mixed / sector rotation dengan sorotan pada pergerakan komoditas global dan sensitivitas kurs USD/IDR.",
     "bullets": [
-      "IHSG berada di 5,151.49 (+0.60% harian, -4.50% 1 bulan) dengan kurs USD/IDR di Rp 18,491 (+0.77% 1M).",
-      "Komoditas acuan: Emas di $3,593.7/oz (-2.0% 1M) dan WTI Oil di $80.94/bbl (-1.8% 1M) — langsung memengaruhi margin emiten tambang, energi, serta eksportir RI.",
+      "IHSG berada di 5,151.49 (+0.60% harian, -4.50% 1 bulan) dengan kurs USD/IDR di Rp 18,418 (+0.93% 1M).",
+      "Komoditas acuan: Emas di $3,588.9/oz (-1.1% 1M) dan WTI Oil di $80.64/bbl (-6.7% 1M) — langsung memengaruhi margin emiten tambang, energi, serta eksportir RI.",
       "Rotasi watchlist IDX (1M): pemimpin penguatan di TLKM (+4.3% 1M), BBCA (+1.7% 1M); sementara tekanan terbesar di ADRO (-8.5% 1M), MEDC (-10.7% 1M)."
     ]
   }
